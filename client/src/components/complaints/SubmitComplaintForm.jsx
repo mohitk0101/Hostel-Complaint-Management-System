@@ -21,7 +21,7 @@ const SubmitComplaintForm = ({ onSubmit, loading = false }) => {
     if (!issue) errs.issue = 'Please select an issue type';
     setErrors(errs);
     return Object.keys(errs).length === 0;
-  };
+  };  
 
   const handleSubmit = (e) => {
     e.preventDefault();
